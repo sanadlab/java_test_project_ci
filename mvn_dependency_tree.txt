@@ -1,0 +1,18 @@
+org.quickfixj:quickfixj-distribution:pom:3.0.0-SNAPSHOT
++- org.quickfixj:quickfixj-codegenerator:jar:3.0.0-SNAPSHOT:compile
++- org.quickfixj:quickfixj-dictgenerator:jar:3.0.0-SNAPSHOT:compile
++- org.quickfixj:quickfixj-core:jar:3.0.0-SNAPSHOT:compile
++- org.quickfixj:quickfixj-all:jar:3.0.0-SNAPSHOT:compile
++- org.quickfixj:quickfixj-examples-banzai:jar:3.0.0-SNAPSHOT:compile
++- org.quickfixj:quickfixj-examples-executor:jar:3.0.0-SNAPSHOT:compile
++- org.quickfixj:quickfixj-examples-ordermatch:jar:3.0.0-SNAPSHOT:compile
++- org.quickfixj:quickfixj-messages-all:jar:3.0.0-SNAPSHOT:compile
++- org.quickfixj:quickfixj-messages-fix50sp2:jar:3.0.0-SNAPSHOT:compile
++- org.quickfixj:quickfixj-messages-fix50sp1:jar:3.0.0-SNAPSHOT:compile
++- org.quickfixj:quickfixj-messages-fixt11:jar:3.0.0-SNAPSHOT:compile
++- org.quickfixj:quickfixj-messages-fix50:jar:3.0.0-SNAPSHOT:compile
++- org.quickfixj:quickfixj-messages-fix44:jar:3.0.0-SNAPSHOT:compile
++- org.quickfixj:quickfixj-messages-fix43:jar:3.0.0-SNAPSHOT:compile
++- org.quickfixj:quickfixj-messages-fix42:jar:3.0.0-SNAPSHOT:compile
++- org.quickfixj:quickfixj-messages-fix41:jar:3.0.0-SNAPSHOT:compile
+\- org.quickfixj:quickfixj-messages-fix40:jar:3.0.0-SNAPSHOT:compile
