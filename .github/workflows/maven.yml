@@ -8,12 +8,6 @@ on:
       - bump-test-1
       - bump-test-2
     types: [reopened, opened, synchronize]
-  push:
-    branches:
-      - main
-      - bump-test
-      - bump-test-1
-      - bump-test-2
 
 jobs:
   test:
